@@ -5,10 +5,6 @@
   I build web and mobile applications, working across backend services, user interfaces, and databases.
 </p>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=cookercandle&theme=onedark&no-frame=true&no-bg=true" alt="GitHub profile trophies" /></a>
-</p>
-
 <h3 align="center">What I work with</h3>
 
 <p align="center">
